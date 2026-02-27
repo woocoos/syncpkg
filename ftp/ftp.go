@@ -12,8 +12,8 @@ import (
 
 	"github.com/secsy/goftp"
 
-	"github.com/cploutarchou/syncpkg/worker"
 	"github.com/fsnotify/fsnotify"
+	"github.com/woocoos/syncpkg/worker"
 )
 
 var logger = log.New(os.Stdout, "ftp: ", log.Lshortfile)
